@@ -1,0 +1,1 @@
+"""Book search package for Nomic embeddings + OpenSearch k-NN."""

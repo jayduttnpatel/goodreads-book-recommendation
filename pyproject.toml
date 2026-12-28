@@ -1,0 +1,26 @@
+[project]
+name = "bookrecommendation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "einops>=0.8.2",
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.1",
+    "langchain-chroma>=1.2.0",
+    "langchain-core>=1.9.6",
+    "langchain-huggingface>=1.3.0",
+    "opensearch-py>=3.2.0",
+    "pyspark>=4.3.0",
+    "sentence-transformers<6",
+    "streamlit>=1.69.0",
+    "transformers<5",
+]
+
+[project.scripts]
+bookrecommendation = "bookrecommendation:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
